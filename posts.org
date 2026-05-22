@@ -14,3 +14,11 @@ This is your first post. The =DRAFT= keyword marks it draft;
 remove it before publishing.
 
 Add more posts with M-x my-blog-new-post.
+
+* DRAFT Postnumber1
+:PROPERTIES:
+:EXPORT_FILE_NAME: postnumber1
+:EXPORT_HUGO_LASTMOD: <2026-05-22>
+:END:
+
+hey this is a post !
