@@ -1,0 +1,16 @@
+#+hugo_base_dir: ./
+#+hugo_section: posts
+#+author: ig
+#+options: author:t email:nil creator:nil timestamp:nil
+#+startup: showall
+
+* DRAFT Hello, World :@general:
+:PROPERTIES:
+:EXPORT_FILE_NAME: hello-world
+:EXPORT_HUGO_LASTMOD: <2026-05-22>
+:END:
+
+This is your first post. The =DRAFT= keyword marks it draft;
+remove it before publishing.
+
+Add more posts with M-x my-blog-new-post.
